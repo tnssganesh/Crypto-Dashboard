@@ -1,0 +1,61 @@
+/* Individual highlight list box */
+.highlight-list {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  padding: 15px;
+  /* Optional: Set a fixed height for consistent sizing */
+  height: 400px; 
+  overflow: hidden; /* Prevents content from overflowing if the list is too long */
+}
+
+/* Title and "more" link styling */
+.highlight-list h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.highlight-list h3 .more-link {
+  font-size: 14px;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: normal;
+}
+
+/* Icons for highlight titles (using pseudo-elements) */
+.highlight-list.trending-coins h3::before {
+  content: '🔥';
+  margin-right: 8px;
+}
+/* You would add similar rules for other types like 'New Coins', 'Top Gainers', etc. */
+
+/* Table within the highlight list */
+.highlight-list table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Table headers within a highlight list */
+.highlight-list th {
+  font-size: 14px;
+  font-weight: 500;
+  color: #888;
+  text-align: left;
+  padding-bottom: 8px;
+}
+
+/* Individual table row (coin item) */
+.highlight-list td {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* Remove border from the last item */
+.highlight-list tr:last-child td {
+  border-bottom: none;
+}

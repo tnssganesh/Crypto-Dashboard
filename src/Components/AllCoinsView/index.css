@@ -1,0 +1,68 @@
+/* Container for the table */
+.crypto-table-container {
+  overflow-x: auto; /* Allows horizontal scrolling on small screens */
+  width: 100%;
+}
+
+/* Base table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Table header cells */
+thead th {
+  padding: 12px 15px;
+  text-align: left;
+  background-color: #f0f2f5;
+  color: #555;
+  font-weight: 600;
+  white-space: nowrap; /* Prevents headers from wrapping */
+}
+
+/* Table body cells */
+tbody td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  white-space: nowrap; /* Prevents data from wrapping */
+}
+
+/* Adjust column widths to fit content */
+.rank-column {
+  width: 5%;
+}
+.coin-column {
+  width: 20%;
+}
+.buy-column {
+  width: 8%;
+}
+.price-column,
+.change-column {
+  width: 10%;
+}
+.volume-column,
+.market-cap-column {
+  width: 15%;
+}
+.sparkline-column {
+  width: 12%;
+}
+
+/* Buy button styling */
+.buy-button {
+  background-color: #5cb85c;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Text alignment for specific columns */
+.price-column,
+.change-column,
+.volume-column,
+.market-cap-column {
+  text-align: right;
+}

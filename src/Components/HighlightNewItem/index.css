@@ -1,0 +1,54 @@
+.highlight-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.highlight-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.highlight-list li:last-child {
+  border-bottom: none;
+}
+
+.highlight-list .coin-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.highlight-list .coin-info img {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+
+.highlight-list .coin-details {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.highlight-list .coin-details .coin-price {
+  font-size: 15px;
+  color: #555;
+  font-weight: 500;
+}
+
+.highlight-list .price-change {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.highlight-list .price-change.positive {
+  color: #28a745;
+}
+
+.highlight-list .price-change.negative {
+  color: #dc3545;
+}
